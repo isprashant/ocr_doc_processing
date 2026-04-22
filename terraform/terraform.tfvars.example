@@ -1,0 +1,8 @@
+aws_region            = "us-east-1"
+project_name          = "ai-doc-pipeline"
+environment           = "dev"
+llm_provider          = "bedrock"
+llm_model_id          = "anthropic.claude-3-haiku-20240307-v1:0"
+openai_secret_name    = ""
+anthropic_secret_name = ""
+textract_feature      = "detect_document_text"
